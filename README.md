@@ -10,9 +10,8 @@ I'm a Software Engineering student passionate about bringing interactive ideas t
 ### 🌱 Currently Working On
 * Developing and polishing 2D mobile games in Unity.
 * Designing and optimizing 3D models for web integration.
-* Preparing for game development internships!
 
-- 📫 How to reach me **tuana.albayrak935@gmail.com**
+- 📫 How to reach me **tuanaalbayrak.935@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
